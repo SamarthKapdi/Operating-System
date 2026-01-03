@@ -1,0 +1,17 @@
+# Ignore Windows executables and temporary files
+*.exe
+*.obj
+*.log
+*.dll
+*.pdb
+
+# VS Code settings
+.vscode/
+
+# OS-specific junk
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+*.out
+*.o
